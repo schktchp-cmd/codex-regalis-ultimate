@@ -2,6 +2,8 @@
 
 Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, heaumes, sceaux de cire, couronnes, grimoires, châteaux et ornements d'or ancien.
 
+[Télécharger la dernière version](https://github.com/schktchp-cmd/codex-regalis-ultimate/releases/latest) · [Consulter la FAQ](docs/FAQ.md)
+
 ## Aperçu dans Calibre
 
 ![Codex Regalis Ultime dans la bibliothèque Calibre](Apercu-Bibliotheque-Calibre.png)
@@ -14,6 +16,14 @@ Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, hea
 - Un lot d'icônes de formats (`resources/images/mimetypes/`) et d'appareils (`resources/images/devices/`). Les fichiers qui ne correspondent pas au nom d'une ressource dans ta version sont simplement ignorés par Calibre.
 - Une palette Calibre `.calibre-palette`, le logo validé en plusieurs tailles, un aperçu et un inventaire CSV.
 - Scripts Linux pour installer, faire une sauvegarde complète, désinstaller/annuler l'installation et installer EB Garamond sans `apt` ni privilèges administrateur.
+
+## Compatibilité
+
+- **Calibre :** le pack vise Calibre 6 et versions ultérieures, avec des variantes d'icônes pour les thèmes clairs et sombres. Les ressources disponibles peuvent varier selon la version ; toutes les versions n'ont pas été testées individuellement.
+- **Systèmes :** scripts d'installation pour Linux natif et Flatpak. Bazzite est la cible privilégiée ; aucun installateur Windows ou macOS n'est fourni.
+- **Polices :** EB Garamond est facultative et s'installe séparément pour le compte utilisateur.
+
+Les retours indiquant la version de Calibre, le mode d'installation et la distribution Linux sont les bienvenus pour préciser la compatibilité.
 
 ## Installation (Bazzite avec Flatpak)
 
@@ -59,6 +69,8 @@ Bazzite n'est pas une distribution Debian : ne lance pas `apt`. Le script de pol
 ```
 
 Le script d'installation conserve les icônes remplacées dans `~/.local/share/codex-regalis-ultimate/`. `uninstall.sh` restaure les fichiers présents avant cette version et retire ceux nouvellement créés. Redémarre Calibre après l'opération.
+
+Besoin d'aide ? Consulte la [FAQ de dépannage](docs/FAQ.md).
 
 ## Couverture et limites techniques (important)
 
