@@ -131,3 +131,7 @@ Le pack couvre une large sélection de noms de ressources connues et ajoute des 
 - Parchemin : `#E7D3A2`
 - Acier : `#B1BECA`
 - Titres / interface : Cinzel ou EB Garamond ; la police doit être installée séparément.
+
+## Note sur la création
+
+Une petite partie de ce projet a été réalisée en « vibe coding », avec l'aide d'outils d'IA pour explorer des idées et travailler sur certains changements. Le projet, ses choix de conception et sa validation restent sous la responsabilité de son auteur.

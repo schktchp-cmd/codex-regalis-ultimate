@@ -131,3 +131,7 @@ The pack covers a broad selection of known resource names and adds icons for com
 - Parchment: `#E7D3A2`
 - Steel: `#B1BECA`
 - Headings/interface: Cinzel or EB Garamond; fonts must be installed separately.
+
+## Development note
+
+A small part of this project was created through “vibe coding,” with AI tools helping explore ideas and work on some changes. The project, its design choices, and its validation remain the responsibility of its author.
