@@ -42,6 +42,28 @@ This plugin is separate from the icon installation script. It is intended for Li
 
 ## Install on Bazzite (Flatpak)
 
+### Quick install from the terminal
+
+Copy and paste this entire block into a terminal. It downloads the repository to `~/codex-regalis-ultimate`, updates it if it is already there, and runs the installer automatically. No administrator password or `sudo` is needed.
+
+```bash
+DEST="$HOME/codex-regalis-ultimate"
+if [ -d "$DEST/.git" ]; then
+  git -C "$DEST" pull --ff-only || exit 1
+else
+  git clone --depth 1 https://github.com/schktchp-cmd/codex-regalis-ultimate.git "$DEST" || exit 1
+fi
+cd "$DEST" || exit 1
+chmod +x install.sh uninstall.sh install-police-eb-garamond.sh audit-installation.sh select-style.sh
+./install.sh auto
+```
+
+`auto` selects Flatpak if it is installed, otherwise native Calibre. To choose explicitly, replace `auto` on the last line with `flatpak` or `native`. Close and restart Calibre after installation.
+
+### Manual installation (archive already downloaded)
+
+The detailed steps below are still available if you prefer to download the ZIP archive from GitHub or configure Calibre's path yourself.
+
 From the extracted project folder:
 
 ```bash

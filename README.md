@@ -42,6 +42,28 @@ Cette fonction est un plugin séparé du script d'installation des icônes. Elle
 
 ## Installation (Bazzite avec Flatpak)
 
+### Installation rapide depuis le terminal
+
+Copie-colle ce bloc complet dans un terminal. Il télécharge le dépôt dans `~/codex-regalis-ultimate`, le met à jour s'il existe déjà, puis lance l'installation automatique. Aucun mot de passe administrateur ni `sudo` n'est nécessaire.
+
+```bash
+DEST="$HOME/codex-regalis-ultimate"
+if [ -d "$DEST/.git" ]; then
+  git -C "$DEST" pull --ff-only || exit 1
+else
+  git clone --depth 1 https://github.com/schktchp-cmd/codex-regalis-ultimate.git "$DEST" || exit 1
+fi
+cd "$DEST" || exit 1
+chmod +x install.sh uninstall.sh install-police-eb-garamond.sh audit-installation.sh select-style.sh
+./install.sh auto
+```
+
+Le mode `auto` choisit Flatpak s'il est installé, sinon Calibre natif. Pour choisir explicitement, remplace `auto` par `flatpak` ou `native` à la dernière ligne. Ferme puis relance Calibre après l'installation.
+
+### Installation manuelle (archive déjà téléchargée)
+
+Les étapes détaillées ci-dessous restent disponibles si tu préfères télécharger l'archive ZIP depuis GitHub ou configurer toi-même le chemin de Calibre.
+
 Depuis le dossier extrait :
 
 ```bash
