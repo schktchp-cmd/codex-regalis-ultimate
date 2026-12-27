@@ -16,6 +16,7 @@ Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, hea
 - Un lot d'icônes de formats (`resources/images/mimetypes/`) et d'appareils (`resources/images/devices/`). Les fichiers qui ne correspondent pas au nom d'une ressource dans ta version sont simplement ignorés par Calibre.
 - Une palette Calibre `.calibre-palette`, le logo validé en plusieurs tailles, un aperçu et un inventaire CSV.
 - Scripts Linux pour installer, faire une sauvegarde complète, désinstaller/annuler l'installation et installer EB Garamond sans `apt` ni privilèges administrateur.
+- Un plugin Calibre facultatif pour afficher un curseur plume dans la fenêtre principale, sans modifier le curseur global du bureau.
 
 ## Compatibilité
 
@@ -24,6 +25,18 @@ Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, hea
 - **Polices :** EB Garamond est facultative et s'installe séparément pour le compte utilisateur.
 
 Les retours indiquant la version de Calibre, le mode d'installation et la distribution Linux sont les bienvenus pour préciser la compatibilité.
+
+## Curseur plume (plugin facultatif)
+
+Le plugin applique un curseur plume à la fenêtre principale de Calibre. Les contrôles qui définissent leur propre curseur, comme les champs de texte, conservent leur curseur natif. Il ne remplace pas le thème de curseur KDE et ne modifie pas les autres applications.
+
+1. Dans Calibre, ouvre **Préférences → Plugins → Charger un plugin depuis un fichier**.
+2. Sélectionne `cursor-plugin/Codex-Regalis-Cursor.zip`, puis confirme l'avertissement de sécurité de Calibre.
+3. Redémarre Calibre.
+
+Le curseur est activé au démarrage. Pour le désactiver, ajoute l'action **Curseur Codex Regalis** à une barre d'outils depuis les préférences des barres d'outils, puis clique dessus. Pour revenir entièrement au curseur normal, désactive ou désinstalle le plugin dans les préférences des plugins et redémarre Calibre.
+
+Cette fonction est un plugin séparé du script d'installation des icônes. Elle est conçue pour Linux et n'a pas encore été testée sur toutes les versions de Calibre ni sur Wayland et X11.
 
 ## Installation (Bazzite avec Flatpak)
 

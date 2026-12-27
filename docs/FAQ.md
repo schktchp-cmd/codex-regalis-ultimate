@@ -41,3 +41,9 @@ Le script restaure les images sauvegardées et supprime les nouvelles ressources
 ## Quelle version de Calibre est prise en charge ?
 
 Le pack vise Calibre 6 et les versions ultérieures, mais toutes les versions et distributions n'ont pas été testées individuellement. En signalant un problème, indique la version de Calibre, ta distribution et si Calibre est installé en Flatpak ou en natif.
+
+## Comment activer ou désactiver le curseur plume ?
+
+Installe `cursor-plugin/Codex-Regalis-Cursor.zip` avec **Préférences → Plugins → Charger un plugin depuis un fichier**, puis redémarre Calibre. Le curseur ne s'applique qu'à la fenêtre principale de Calibre ; les contrôles qui choisissent leur propre curseur, comme les champs de texte, conservent le leur. Pour le désactiver, ajoute l'action **Curseur Codex Regalis** à une barre d'outils et clique dessus, ou désactive/désinstalle le plugin puis redémarre.
+
+Le plugin est indépendant de `install.sh` et `uninstall.sh` : il se gère depuis les préférences des plugins de Calibre.
