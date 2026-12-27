@@ -10,6 +10,10 @@ command -v zip >/dev/null 2>&1 || { echo "zip est requis pour construire le plug
   echo "Sources du plugin incomplètes." >&2
   exit 1
 }
+[[ -s "$SOURCE/assets/book-cursor.png" && -s "$SOURCE/assets/arrow-cursor.png" ]] || {
+  echo "Images des curseurs manquantes." >&2
+  exit 1
+}
 
 OUTPUT_DIR="$(dirname -- "$OUTPUT")"
 mkdir -p "$OUTPUT_DIR"

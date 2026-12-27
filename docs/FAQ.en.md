@@ -44,8 +44,8 @@ The script restores backed-up images and removes resources newly installed by th
 
 The pack targets Calibre 6 and later, but not every version or Linux distribution has been tested individually. When reporting an issue, include your Calibre version, Linux distribution, and whether you use Flatpak or a native installation.
 
-## How do I enable or disable the feather cursor?
+## How do I switch between the custom cursors?
 
-Install `cursor-plugin/Codex-Regalis-Cursor.zip` from **Preferences → Plugins → Load plugin from file**, then restart Calibre. The cursor applies only to Calibre's main window; widgets that choose their own cursor, such as text fields, keep theirs. To turn it off, add **Codex Regalis Cursor** to a toolbar and click it, or disable/uninstall the plugin and restart Calibre.
+Install `cursor-plugin/Codex-Regalis-Cursor.zip` from **Preferences → Plugins → Load plugin from file**, then restart Calibre. The cursor applies only to Calibre's main window; widgets that choose their own cursor, such as text fields, keep theirs. Add **Codex Regalis Cursor** to a toolbar and click it to cycle between the book, arrow, and system cursor. The transparent cursor images use the standard 32 × 32 px size.
 
 The plugin is independent of `install.sh` and `uninstall.sh`; manage it in Calibre's plugin preferences.

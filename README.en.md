@@ -18,7 +18,7 @@ A chivalric theme inspired by illuminated manuscripts, heraldry, crossed swords,
 - Themed format icons (`resources/images/mimetypes/`) and device icons (`resources/images/devices/`). Calibre simply ignores resource names it does not use.
 - A Calibre `.calibre-palette`, application logos in several sizes, previews, and a CSV icon inventory.
 - Linux scripts to install, back up, uninstall/roll back, and install EB Garamond without `apt` or administrator privileges.
-- An optional Calibre plugin that adds a feather cursor to Calibre's main window without changing the desktop-wide cursor.
+- An optional Calibre plugin that switches between book and arrow cursors without changing the desktop-wide cursor.
 
 ## Compatibility
 
@@ -28,15 +28,15 @@ A chivalric theme inspired by illuminated manuscripts, heraldry, crossed swords,
 
 Feedback is welcome. Please include your Calibre version, Linux distribution, and whether you use Flatpak or a native installation.
 
-## Feather cursor (optional plugin)
+## Custom cursors (optional plugin)
 
-The plugin applies a feather cursor to Calibre's main window. Widgets that set their own cursor, such as text fields, keep their usual cursor. It does not replace the KDE cursor theme or affect other applications.
+The plugin applies the book cursor at startup in Calibre's main window. Both supplied images have transparent backgrounds and are resized to the standard **32 × 32 px** cursor size. Widgets that set their own cursor, such as text fields, keep their usual cursor. The plugin does not replace the KDE cursor theme or affect other applications.
 
 1. In Calibre, open **Preferences → Plugins → Load plugin from file**.
 2. Select `cursor-plugin/Codex-Regalis-Cursor.zip` and confirm Calibre's security warning.
 3. Restart Calibre.
 
-The cursor is enabled at startup. To turn it off, add **Codex Regalis Cursor** to a toolbar in the toolbar preferences and click it. To fully restore the default cursor, disable or uninstall the plugin in Calibre's plugin preferences and restart Calibre.
+To switch cursors, add **Codex Regalis Cursor** to a toolbar in the toolbar preferences and click it. Each click cycles from the **book** to the **arrow**, to the **system cursor**, and back to the book. To disable the plugin, disable or uninstall it in Calibre's plugin preferences and restart Calibre.
 
 This plugin is separate from the icon installation script. It is intended for Linux and has not yet been tested on every Calibre version or under both Wayland and X11.
 
