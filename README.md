@@ -2,6 +2,10 @@
 
 Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, heaumes, sceaux de cire, couronnes, grimoires, châteaux et ornements d'or ancien.
 
+## Aperçu dans Calibre
+
+![Codex Regalis Ultime dans la bibliothèque Calibre](Apercu-Bibliotheque-Calibre.png)
+
 ## Ce que contient cette version
 
 - Un large lot d'icônes PNG avec des noms de ressources Calibre : barre d'outils, menus contextuels, préférences et leurs sous-catégories, lecteur, éditeur, navigation, boîtes de dialogue et actions courantes.
