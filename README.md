@@ -2,6 +2,8 @@
 
 Thème chevaleresque : enluminure sur parchemin, blasons, épées croisées, heaumes, sceaux de cire, couronnes, grimoires, châteaux et ornements d'or ancien.
 
+[Français](README.md) · [English](README.en.md)
+
 [Télécharger la dernière version](https://github.com/schktchp-cmd/codex-regalis-ultimate/releases/latest) · [Consulter la FAQ](docs/FAQ.md)
 
 ## Aperçu dans Calibre

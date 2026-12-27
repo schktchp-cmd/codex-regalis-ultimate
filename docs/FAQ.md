@@ -1,5 +1,7 @@
 # FAQ et dépannage
 
+[Français](FAQ.md) · [English](FAQ.en.md)
+
 ## Les icônes n'ont pas changé
 
 Ferme complètement Calibre après l'installation, puis relance-le avec **Calibre — Codex Regalis Ultime**. En Flatpak, tu peux fermer l'application avec :
