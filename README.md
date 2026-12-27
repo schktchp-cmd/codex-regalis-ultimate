@@ -36,15 +36,21 @@ Le plugin applique le curseur livre au démarrage dans la fenêtre principale de
 2. Sélectionne `cursor-plugin/Codex-Regalis-Cursor.zip`, puis confirme l'avertissement de sécurité de Calibre.
 3. Redémarre Calibre.
 
-Pour alterner, ajoute l'action **Curseur Codex Regalis** à une barre d'outils depuis les préférences des barres d'outils, puis clique successivement pour passer du **livre** à la **flèche**, au **curseur normal**, puis de nouveau au livre. Pour désactiver le plugin, désactive-le ou désinstalle-le dans les préférences des plugins et redémarre Calibre.
+Pour alterner, ouvre **Affichage → Codex Regalis — Curseur suivant / Next cursor** (ou ajoute l'action **Curseur Codex Regalis** à une barre d'outils) pour passer du **livre** à la **flèche**, au **curseur normal**, puis de nouveau au livre.
 
 Cette fonction est un plugin séparé du script d'installation des icônes. Elle est conçue pour Linux et n'a pas encore été testée sur toutes les versions de Calibre ni sur Wayland et X11.
+
+## Mode cinéma (grille de couvertures)
+
+Dans Calibre, ouvre **Affichage → Codex Regalis — Mode cinéma / Cinema mode**. La grille de couvertures prend la place centrale ; le navigateur d'étiquettes, les détails du livre et les panneaux secondaires sont temporairement masqués pour laisser plus d'espace aux couvertures. La barre de recherche reste accessible. Réactive la même commande pour retrouver exactement la disposition précédente.
+
+Tu peux aussi choisir le mode cinéma dans le menu déroulant de l'action **Curseur Codex Regalis** ajoutée aux barres d'outils. Pour adapter l'apparence des couvertures, règle leur taille dans **Préférences → Apparence et présentation → Grille de couvertures**.
 
 ## Installation (Bazzite avec Flatpak)
 
 ### Installation rapide depuis le terminal
 
-Copie-colle ce bloc complet dans un terminal. Il télécharge le dépôt dans `~/codex-regalis-ultimate`, le met à jour s'il existe déjà, puis lance l'installation automatique. Aucun mot de passe administrateur ni `sudo` n'est nécessaire.
+Ferme Calibre, puis copie-colle ce bloc complet dans un terminal. Il télécharge le dépôt dans `~/codex-regalis-ultimate`, le met à jour s'il existe déjà, puis lance l'installation automatique. Aucun mot de passe administrateur ni `sudo` n'est nécessaire.
 
 ```bash
 DEST="$HOME/codex-regalis-ultimate"
@@ -58,7 +64,7 @@ chmod +x install.sh uninstall.sh install-police-eb-garamond.sh audit-installatio
 ./install.sh auto
 ```
 
-Le mode `auto` choisit Flatpak s'il est installé, sinon Calibre natif. Pour choisir explicitement, remplace `auto` par `flatpak` ou `native` à la dernière ligne. Ferme puis relance Calibre après l'installation.
+Le mode `auto` choisit Flatpak s'il est installé, sinon Calibre natif. Pour choisir explicitement, remplace `auto` par `flatpak` ou `native` à la dernière ligne. La commande installe aussi le plugin de curseur et le mode cinéma dans Calibre. Ferme puis relance Calibre après l'installation.
 
 ### Installation manuelle (archive déjà téléchargée)
 
@@ -105,7 +111,7 @@ Bazzite n'est pas une distribution Debian : ne lance pas `apt`. Le script de pol
 ./uninstall.sh
 ```
 
-Le script d'installation conserve les icônes remplacées dans `~/.local/share/codex-regalis-ultimate/`. `uninstall.sh` restaure les fichiers présents avant cette version et retire ceux nouvellement créés. Redémarre Calibre après l'opération.
+Le script d'installation conserve les icônes remplacées dans `~/.local/share/codex-regalis-ultimate/`. `uninstall.sh` restaure les fichiers présents avant cette version et retire ceux nouvellement créés. Le plugin se désactive ou se désinstalle dans **Préférences → Plugins**. Redémarre Calibre après l'opération.
 
 Besoin d'aide ? Consulte la [FAQ de dépannage](docs/FAQ.md).
 

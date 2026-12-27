@@ -61,13 +61,40 @@ printf '%s\n' "$DESKTOP" > "$STATE/desktop-path.txt"
 printf '%s\n' "$WRAPPER" > "$STATE/wrapper-path.txt"
 printf '%s\n' "$ICON_DEST" > "$STATE/icon-path.txt"
 printf '%s\n' "$STATE" > "$STATE_ROOT/active-state-dir.txt"
+
+PLUGIN_SOURCE="$ROOT/cursor-plugin/Codex-Regalis-Cursor.zip"
+PLUGIN_STAGING="$CONFIG/.codex-regalis-cursor.zip"
+[[ -s "$PLUGIN_SOURCE" ]] || { echo "Archive du plugin de curseur manquante : $PLUGIN_SOURCE" >&2; exit 1; }
+cp -f "$PLUGIN_SOURCE" "$PLUGIN_STAGING"
+if [[ "$MODE" == flatpak ]]; then
+  if ! flatpak run --filesystem="$CONFIG" --command=calibre-customize --env=CALIBRE_CONFIG_DIRECTORY="$CONFIG" "$APP_ID" --add-plugin "$PLUGIN_STAGING"; then
+    echo "Échec de l'installation automatique du plugin. Archive conservée pour une installation manuelle : $PLUGIN_STAGING" >&2
+    exit 1
+  fi
+else
+  CUSTOMIZE=""
+  if command -v calibre-customize >/dev/null 2>&1; then CUSTOMIZE="$(command -v calibre-customize)"
+  elif [[ -x /opt/calibre/calibre-customize ]]; then CUSTOMIZE="/opt/calibre/calibre-customize"
+  else
+    echo "calibre-customize introuvable. Archive conservée pour une installation manuelle : $PLUGIN_STAGING" >&2
+    exit 1
+  fi
+  if ! CALIBRE_CONFIG_DIRECTORY="$CONFIG" "$CUSTOMIZE" --add-plugin "$PLUGIN_STAGING"; then
+    echo "Échec de l'installation automatique du plugin. Archive conservée pour une installation manuelle : $PLUGIN_STAGING" >&2
+    exit 1
+  fi
+fi
+rm -f "$PLUGIN_STAGING"
+
 echo "Mode : $MODE"
 echo "Dossier de configuration : $CONFIG"
 echo "Ressources installées : $count fichiers PNG (icônes, sous-menus, préférences, formats et couvertures)"
+echo "Plugin curseur et mode cinéma installés dans Calibre."
 echo "Sauvegarde de cette installation : $STATE/backups"
 echo "Lanceur : $DESKTOP"
 echo
 echo "Ferme complètement Calibre, puis relance-le avec ‘Calibre — Codex Regalis Ultime’."
 if [[ "$MODE" == flatpak ]]; then echo "Commande de fermeture : flatpak kill $APP_ID"; fi
+echo "Dans Calibre, ouvre le menu Affichage > Codex Regalis pour activer le mode cinéma ou changer de curseur."
 echo "Importe la palette dans Préférences > Apparence et présentation > Ajuster les couleurs > Importer."
 echo "Les polices ne sont pas incluses; utilise install-police-eb-garamond.sh si nécessaire."

@@ -48,4 +48,8 @@ Le pack vise Calibre 6 et les versions ultérieures, mais toutes les versions et
 
 Installe `cursor-plugin/Codex-Regalis-Cursor.zip` avec **Préférences → Plugins → Charger un plugin depuis un fichier**, puis redémarre Calibre. Le curseur ne s'applique qu'à la fenêtre principale de Calibre ; les contrôles qui choisissent leur propre curseur, comme les champs de texte, conservent le leur. Ajoute l'action **Curseur Codex Regalis** à une barre d'outils et clique dessus pour alterner entre le livre, la flèche et le curseur normal. Les images des curseurs sont transparentes et au format standard 32 × 32 px.
 
-Le plugin est indépendant de `install.sh` et `uninstall.sh` : il se gère depuis les préférences des plugins de Calibre.
+Le script d'installation rapide l'installe automatiquement. Tu peux aussi l'ajouter manuellement avec **Préférences → Plugins → Charger un plugin depuis un fichier**. Désactive-le ou désinstalle-le depuis les préférences des plugins ; `uninstall.sh` restaure les icônes mais ne désinstalle pas les plugins Calibre.
+
+## Comment activer le mode cinéma ?
+
+Après installation et redémarrage, ouvre **Affichage → Codex Regalis — Mode cinéma / Cinema mode**. La grille de couvertures s'affiche avec plus d'espace et les panneaux latéraux sont masqués temporairement. Choisis de nouveau la commande pour restaurer la disposition précédente. L'action est aussi accessible dans le menu déroulant du bouton de barre d'outils du plugin.

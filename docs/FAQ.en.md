@@ -48,4 +48,8 @@ The pack targets Calibre 6 and later, but not every version or Linux distributio
 
 Install `cursor-plugin/Codex-Regalis-Cursor.zip` from **Preferences → Plugins → Load plugin from file**, then restart Calibre. The cursor applies only to Calibre's main window; widgets that choose their own cursor, such as text fields, keep theirs. Add **Codex Regalis Cursor** to a toolbar and click it to cycle between the book, arrow, and system cursor. The transparent cursor images use the standard 32 × 32 px size.
 
-The plugin is independent of `install.sh` and `uninstall.sh`; manage it in Calibre's plugin preferences.
+The quick installer installs the plugin automatically. You can also add it manually from **Preferences → Plugins → Load plugin from file**. Disable or uninstall it in Calibre's plugin preferences; `uninstall.sh` restores the icons but does not remove Calibre plugins.
+
+## How do I enable Cinema mode?
+
+After installation and restart, open **View → Codex Regalis — Mode cinéma / Cinema mode**. The cover grid expands and the side panels are temporarily hidden. Select the command again to restore your previous layout. The mode is also available from the plugin toolbar button's drop-down menu.
